@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ultraviolet Proxy</title>
+  <style>
+    body {
+      background-color: #1e1e2f;
+      color: #fff;
+      font-family: Arial, sans-serif;
+      text-align: center;
+      padding: 50px;
+    }
+    input {
+      padding: 10px;
+      width: 300px;
+      border-radius: 5px;
+      border: none;
+    }
+    button {
+      padding: 10px 20px;
+      margin-left: 10px;
+      border: none;
+      border-radius: 5px;
+      background-color: #4caf50;
+      color: white;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+  <h1>Ultraviolet Proxy</h1>
+  <p>Enter a URL to browse anonymously:</p>
+  <input type="text" id="urlInput" placeholder="https://example.com" />
+  <button onclick="launchProxy()">Go</button>
+
+  <script>
+    function launchProxy() {
+      const url = document.getElementById('urlInput').value;
+      if (!url) return alert('Please enter a URL');
+      window.open(url, '_blank');
+    }
+  </script>
+</body>
+</html>
